@@ -12,7 +12,7 @@ The name `"c"` automatically resolves to the C standard library for the target p
 Example:
 
 ```
-from "c" import fopen, fread, fclose;
+from "c" import fopen fread fclose;
 ```
 
 For now, the file is not accessed, and just leads to the generated assembly importing the given symbols. However symbols might be checked for by the compiler at compile time sometime in the future.
