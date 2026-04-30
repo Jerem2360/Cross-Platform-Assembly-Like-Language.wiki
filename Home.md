@@ -20,7 +20,7 @@ For now, the file is not accessed, and just leads to the generated assembly impo
 
 # The code block statement
 
-This statement defines a block where CPU instructions can go. 
+This statement defines a block where [CPU instructions](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/CPU-instructions) can go. 
 
 It may optionally have:
 - attributes
@@ -51,7 +51,7 @@ Other statements cannot appear inside a code block.
 
 # The data statement
 
-This statement defines static data for the program. That data has a type and optionally a value.
+This statement defines static data for the program. That data has a [type](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/DataTypes) and optionally a value.
 If the value is a string literal, the type of the data becomes the type of each character of the 
 string.
 
