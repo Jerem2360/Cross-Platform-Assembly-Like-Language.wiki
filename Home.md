@@ -28,9 +28,13 @@ It may optionally have:
 - parameters (requires a calling convention to be selected in the attributes)
 - a return type (requires a calling convention to be selected in the attributes)
 
-A label that is defined just before a code block points to the first instruction of that code block.
-If the code block has a name, a label is generated with the block's name pointing to the first instruction 
+A symbol that is defined just before a code block points to the first instruction of that code block.
+If the code block has a name, a symbol is generated with the block's name pointing to the first instruction 
 of that code block.
+Each parameter is assigned a register following the rules of the calling convention that the code block uses.
+
+A code block is guaranteed to preserve the caller's registers if and only if it defines a calling convention and
+it is called with that same calling convention.
 
 Examples:
 ```
