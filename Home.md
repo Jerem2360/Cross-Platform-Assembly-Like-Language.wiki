@@ -23,7 +23,7 @@ For now, the file is not accessed, and just leads to the generated assembly impo
 This statement defines a block where [CPU instructions](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/CPU-instructions) can go. 
 
 It may optionally have:
-- attributes
+- [attributes](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/Attributes)
 - a name (in which case it becomes a function)
 - parameters (requires a calling convention to be selected in the attributes)
 - a return type (requires a calling convention to be selected in the attributes)
