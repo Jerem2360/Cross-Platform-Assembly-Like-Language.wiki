@@ -12,6 +12,7 @@ Code blocks that specify a return type can refer to the `result` symbol to acces
 # Declarations
 
 Declarations define a box, and assigns it a type.
+Using a box requires it to either be in the block's parameter list or to be declared in this way.
 
 Example:
 ```
@@ -76,8 +77,9 @@ Example:
 
 ## The call instruction
 
-Calls the provided symbol or function. If a calling convention is provided in the attributes, that calling convention is applied to the call.
-Parameters and a return location can only be specified if a calling convention is provided.
+Calls the provided symbol or function. If a calling convention is provided in the [attributes](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/Attributes), that calling convention is applied to the call. 
+If the callee is known to have declared a calling convention, then this calling convention is used by default. So far, this is only detected if the callee is defined in the same source file as the call. 
+Parameters and a return location can only be specified if a calling convention is defined.
 
 Parameters, attributes and return location are optional.
 
@@ -91,9 +93,9 @@ call [callconv] puts(message) -> $out;
 
 This instruction always preserves the values of the local boxes by pushing them to the stack.
 Specifying a calling convention changes the way those boxes are preserved.
-However, it only preserves the values of individual specific registers if a calling convention is used.
+However, it does not guarantee the preservation of any specific general purpose or floating point register.
 
-The target operand of a call must be a pointer-like value.
+The callee must be a pointer-like value, but cannot be a local label. 
 
 ## The exit instruction
 
@@ -136,7 +138,7 @@ Example:
 
 ## Custom Instructions
 
-The program can use CPU-specific instructions by prefixing their name with `#`. Note however that conditional compilation must be used in combination with this to preserve cross-platformness of the program.
+The program can use CPU-specific instructions by prefixing their name with `#`. Note however that conditional compilation must be used in combination with this to preserve cross-platform-ness of the program.
 
 Examples:
 ```
@@ -149,7 +151,7 @@ Examples:
 
 Box operands of a CPU instruction are substitued with the underlying register. 
 There is no guarantee that a custom instruction will preserve registers or local boxes.
-Custom instructions may break the program if misused.
+Custom instructions may break even a well-formed program if misused.
 
 
 
