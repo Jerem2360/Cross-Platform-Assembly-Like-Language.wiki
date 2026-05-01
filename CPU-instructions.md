@@ -7,7 +7,7 @@ Boxes contain garbage data until they are first assigned a value.
 
 Internally, each box is assigned a register on the CPU.
 
-Code blocks that specify a return type can refer to the `result` symbol to access the their return location.
+Code blocks that specify a return type can refer to the `result` symbol to access their return location.
 
 # Declarations
 
