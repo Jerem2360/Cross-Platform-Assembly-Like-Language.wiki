@@ -34,7 +34,7 @@ of that code block.
 Each parameter is assigned a register following the rules of the calling convention that the code block uses.
 
 A code block is guaranteed to preserve the caller's registers if and only if it defines a calling convention and
-it is called with that same calling convention.
+it is called with that same calling convention. This is done by pushing the appropriate registers to the stack.
 
 Examples:
 ```
