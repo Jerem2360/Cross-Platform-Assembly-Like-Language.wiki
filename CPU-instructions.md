@@ -149,7 +149,7 @@ Examples:
     #syscall;   // perform a syscall
 ```
 
-Box operands of a CPU instruction are substitued with the underlying register. 
+Box operands of such instructions are substitued with the underlying register. 
 There is no guarantee that a custom instruction will preserve registers or local boxes.
 Custom instructions may break even a well-formed program if misused.
 
