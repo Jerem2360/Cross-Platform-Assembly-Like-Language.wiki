@@ -1,7 +1,7 @@
-Welcome to the *Cross-Platform Assembly-Like Language* wiki.
+Welcome to the *Cross-Platform Assembly-Like Language* (CroPALL) wiki.
 
 
-A program in this language is a sequence of statements, as described below.
+A program in CroPALL is a sequence of statements, as described below.
 
 # The import statement
 
@@ -28,10 +28,12 @@ It may optionally have:
 - parameters (requires a calling convention to be selected in the attributes)
 - a return type (requires a calling convention to be selected in the attributes)
 
-A symbol that is defined just before a code block points to the first instruction of that code block.
-If the code block has a name, a symbol is generated with the block's name pointing to the first instruction 
+A symbol that is defined just before a code block points to the beginning of that code block.
+If the code block has a name, a symbol is generated with the block's name pointing to the beginning 
 of that code block.
 Each parameter is assigned a register following the rules of the calling convention that the code block uses.
+
+Code blocks that use a calling convention may have additional assembly instructions inserted at their start and end to comply with the calling convention.
 
 A code block is guaranteed to preserve the caller's registers if and only if it defines a calling convention and
 it is called with that same calling convention. This is done by pushing the appropriate registers to the stack.
