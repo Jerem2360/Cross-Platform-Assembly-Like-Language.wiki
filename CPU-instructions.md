@@ -37,7 +37,7 @@ There are several possible operators:
 - `-=`: Subtracts the right operand from the left operand, and puts the result in the left operand. If one operand is a float, the other must also be. 
 - `*=`: Multiplies the left operand and the right operand, and puts the result in the left operand. If one operand is a float, the other must also be. 
 - `/=`: Divides the left operand by the right operand, and puts the quotient in the left operand. The remainder is discarded. If one operand is a float, the other must also be. 
-- `<-`: Copies the right operand into the left operand. The size of the operation is that of the left operand. Never performs any conversion: the bits are copied as-is.
+- `<-`: Copies the right operand into the left operand. The size of the operation is that of the smallest operand. Never performs any conversion: the bits are copied as-is.
 - `++`: Increments the left operand by 1. There is no right operand. The left operand cannot be a float.
 - `--`: Decrements the left operand by 1. There is no right operand. The left operand cannot be a float. 
 - `^=`: Performs a XOR between the bits of the left and right operands, and puts the result in the left operand. The operands cannot be floats.
