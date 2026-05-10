@@ -33,22 +33,22 @@ This type of instruction has the form:
 Some instructions don't have a right operand.
 
 There are several possible operators:
-- `+=`: Adds the left operand and the right operand, and puts the result in the left operand
-- `-=`: Subtracts the right operand from the left operand, and puts the result in the left operand
-- `*=`: Multiplies the left operand and the right operand, and puts the result in the left operand
-- `/=`: Divides the left operand by the right operand, and puts the quotient in the left operand. The remainder is discarded.
-- `<-`: Copies the right operand into the left operand. If one operand is a float, the other must also be. The size of the operation is that of the left operand.
+- `+=`: Adds the left operand and the right operand, and puts the result in the left operand. If one operand is a float, the other must also be. 
+- `-=`: Subtracts the right operand from the left operand, and puts the result in the left operand. If one operand is a float, the other must also be. 
+- `*=`: Multiplies the left operand and the right operand, and puts the result in the left operand. If one operand is a float, the other must also be. 
+- `/=`: Divides the left operand by the right operand, and puts the quotient in the left operand. The remainder is discarded. If one operand is a float, the other must also be. 
+- `<-`: Copies the right operand into the left operand. The size of the operation is that of the left operand. Never performs any conversion: the bits are copied as-is.
 - `++`: Increments the left operand by 1. There is no right operand. The left operand cannot be a float.
-- `--`: Decrements the left operand by 1. There is no right operand. The left operand cannot be a float.
-- `^=`: Performs a XOR between the bits of the left and right operands, and puts the result in the left operand.
-- `&=`: Performs an AND between the bits of the left and right operands, and puts the result in the left operand.
-- `|=`: Performs an OR between the bits of the left and right operands, and puts the result in the left operand.
-- `%=`: Divides the left operand by the right operand, and puts the remainder in the left operand. The quotient is discarded.
+- `--`: Decrements the left operand by 1. There is no right operand. The left operand cannot be a float. 
+- `^=`: Performs a XOR between the bits of the left and right operands, and puts the result in the left operand. The operands cannot be floats.
+- `&=`: Performs an AND between the bits of the left and right operands, and puts the result in the left operand. The operands cannot be floats.
+- `|=`: Performs an OR between the bits of the left and right operands, and puts the result in the left operand. The operands cannot be floats.
+- `%=`: Divides the left operand by the right operand, and puts the remainder in the left operand. The quotient is discarded. The operands cannot be floats.
 
 
 ## The goto instruction
 
-The goto instruction jumps to the provided local label.
+The goto instruction jumps to the provided local label or address. The jump target is restricted to data of type `ptr`.
 
 Example:
 ```
@@ -57,7 +57,7 @@ Example:
 
 ## The if goto instruction
 
-This instruction jumps to the provided label if the given comparison is true.
+This instruction jumps to the provided local label if the given comparison is true.
 The comparison can be:
 - `<left> < <right>`
 - `<left> > <right>`
@@ -84,6 +84,8 @@ Parameters and a return location can only be specified if a calling convention i
 Parameters, attributes and return location are optional.
 
 Not specifying a return location for calling a function that has a return type simply discards the return value.
+
+The target of call instructions is restricted to symbols or data of type `ptr`.
 
 Example:
 ```
