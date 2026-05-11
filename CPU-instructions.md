@@ -21,7 +21,7 @@ Example:
 
 # Instructions
 
-Following the declarations, one can write a sequence of instructions. Multiple types of instructions exist.
+Following the declarations, one can write a sequence of instructions, each accepting 0 or more [operands](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/Instruction-operands). Multiple types of instructions exist.
 
 ## "Simple" instructions
 
