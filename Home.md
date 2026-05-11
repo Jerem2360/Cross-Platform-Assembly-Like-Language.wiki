@@ -57,7 +57,7 @@ Other statements cannot appear inside a code block.
 
 # The data statement
 
-This statement defines static data for the program. That data has a [type](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/DataTypes) and optionally a value.
+This statement defines static data for the program. That data has a [type](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/DataTypes) and optionally a value which can be a string literal or any of the [constant operands](https://github.com/Jerem2360/Cross-Platform-Assembly-Like-Language/wiki/Instruction-operands#constants).
 If the value is a string literal, the type of the data becomes the type of each character of the 
 string.
 
