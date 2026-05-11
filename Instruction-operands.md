@@ -1,4 +1,4 @@
-Instructions inside code block can take 0 or more operands. This page presents the different types of operands available in the CroPALL language.
+Instructions inside code blocks can take 0 or more operands. This page presents the different types of operands available in the CroPALL language.
 
 
 # Constants
