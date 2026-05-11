@@ -63,7 +63,9 @@ This statement defines static data for the program. That data has a [type](https
 If the value is a string literal, the type of the data becomes the type of each character of the 
 string.
 
-[coming soon] Uninitialized data can take the form of an array by providing a size in square brackets as in `data int.32[10];  // array of 10 32-bit integers`
+[coming soon] Uninitialized data can take the form of an array by providing a size in square brackets as in:
+
+`data int.32[10];  // array of 10 32-bit integers`
 
 Examples:
 ```
