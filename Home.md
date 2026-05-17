@@ -158,6 +158,8 @@ Conditional compilation is controlled through four different statements:
 
 None of these statements can appear within a code block. 
 
+The only comparison operators supported yet are `==` and `!=`.
+
 
 Example:
 
