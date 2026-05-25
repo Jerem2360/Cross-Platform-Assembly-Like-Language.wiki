@@ -11,7 +11,7 @@ Constants can be the following:
 - local label names, which can only be used as `goto`/`if ... goto` targets
 
 
-[coming soon] Numeric literals (both int and float) can be expressed in binary (prefix `0b`), octal (prefix `0o`), decimal (no prefix), or hexadecimal (prefix `0x`).
+Numeric literals (both int and float) can be expressed in binary (prefix `0b`), octal (prefix `0o`), decimal (no prefix), or hexadecimal (prefix `0x`).
 
 
 # Storage locations
