@@ -38,7 +38,7 @@ Code blocks that use a calling convention may have additional assembly instructi
 A code block is guaranteed to preserve the caller's registers if and only if it defines a calling convention and
 it is called with that same calling convention. This is done by pushing the appropriate registers to the stack.
 
-[coming soon] Symbol and function names can be surrounded in backticks `` ` `` in order to include special characters. For now, what characters are allowed depends on the assembler.
+Symbol and function names can be surrounded in backticks `` ` `` in order to include special characters. For now, what characters are allowed depends on the assembler.
 
 Examples:
 ```
@@ -102,6 +102,8 @@ sym picture:
 # The symbol statement
 
 This statement defines a symbol with the provided name, pointing at the next byte of the program. Symbols are of type `ptr`.
+
+Symbol and function names can be surrounded in backticks `` ` `` in order to include special characters. For now, what characters are allowed depends on the assembler.
 
 Example:
 ```
